@@ -2,6 +2,7 @@
 name = "mosaica"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
 description = "Overlay mosaic crochet studio: design, import and follow patterns"
 
 [dependencies]

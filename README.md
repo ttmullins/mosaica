@@ -137,3 +137,8 @@ Yarn amounts are estimates. Crochet a swatch and enter your gauge before buying 
 
 Set `MOSAICA_DIR` to use a different data folder, and `MOSAICA_SHOTS` to save pictures of every
 screen while the interface test runs.
+
+## License
+
+[MIT](LICENSE). The built-in designs are covered too. Patterns you import or get from Ravelry still
+belong to their designers.
