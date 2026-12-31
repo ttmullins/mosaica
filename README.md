@@ -3,7 +3,31 @@
 A Windows desktop app for overlay mosaic crochet, written in Rust. It turns pictures into
 patterns you can work, lets you change the yarn colors, and keeps your place while you crochet.
 
-Start it with `target\release\mosaica.exe`. The file runs on its own, so you can copy it anywhere.
+![The pattern library](screenshots/library.png)
+
+| Pattern page | Create from image | Focus view while you crochet |
+| --- | --- | --- |
+| ![](screenshots/pattern.png) | ![](screenshots/create.png) | ![](screenshots/follow.png) |
+
+## Build and run it
+
+There is no ready-made download yet. On Windows 10 or 11:
+
+1. Install Rust from https://rustup.rs. If it offers to install the Visual Studio C++ Build Tools,
+   accept, because Rust needs them on Windows.
+2. Download the code. Either press **Code > Download ZIP** on GitHub and unzip it, or, with Git:
+
+       git clone https://github.com/ttmullins/mosaica.git
+
+3. Open a terminal in the `mosaica` folder and run:
+
+       cargo run --release
+
+The first build downloads the libraries it uses and takes a few minutes. After that, start the app
+with `target\release\mosaica.exe`. If the build says your Rust is too old, run `rustup update`; it was
+last built with Rust 1.100. Mac and Linux have not been tried.
+
+Everything works without an account or key, except browsing Ravelry inside the app.
 
 ## Turn a picture into a pattern
 
@@ -96,9 +120,17 @@ the same thing, both versions are kept. Deleted items go to the `trash` folder i
 
 Yarn amounts are estimates. Crochet a swatch and enter your gauge before buying for a big blanket.
 
-## Building
+## For developers
 
-    cargo build --release
+- `src/pattern.rs`: what a chart is, and the rules that keep it workable
+- `src/convert.rs`, `src/woodcut.rs`, `src/photo.rs`: pictures to patterns
+- `src/written.rs`, `src/chartpdf.rs`, `src/pdf.rs`: reading and writing patterns
+- `src/library.rs`, `src/scenes.rs`, `src/art.rs`: the built-in designs
+- `src/ravelry.rs`, `src/ravelry_account.rs`: Ravelry search and downloads
+- `src/app/`: the screens
+
+`cargo test` also runs a whole session through the real interface, with a pretend Ravelry.
+
     cargo test
     cargo run --release --example starter_catalog -- catalog
     cargo run --release --example starter_catalog -- check ADDRESS
