@@ -1,0 +1,1033 @@
+{
+  "id": "nordic-Throw",
+  "name": "Nordic Sampler",
+  "theme": "Holidays",
+  "kind": "Throw",
+  "source": "BuiltIn",
+  "created": 1798745735,
+  "width": 201,
+  "rows": [
+    {
+      "yarn": 0,
+      "dc": "........................................................................................................................................................................................................."
+    },
+    {
+      "yarn": 1,
+      "dc": "........................................................................................................................................................................................................."
+    },
+    {
+      "yarn": 0,
+      "dc": "........................................................................................................................................................................................................."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.....................................................................................................................................................................................................x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x...................................................................................................................................................................................................x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x...............................................................................................................................................................................................x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxx.xxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x.......................................................................................x.......x.......x.......................................................................................x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxxx...xxxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x.....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx.....xxx.....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx.....x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x......xx......xx......xx......xx......xx......xx......xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx......xx......xx......xx......xx......xx......xx......x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x...............................................................................................................................................................................................x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxx.x.xxxxx.x.xxxxx.x.xxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x..............x.........................................x.......x.......x.......x.....x.x.....x.x.....x.x.....x.......x.......x.......x.........................................x..............x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxx..xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..xxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...........xx.......................................................x.......................................................x.......................................................xx...........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxx..xxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxx..xxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxx..xxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxx..xxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...........xx..........................xxx.........................xx...........................x...........................xx.........................xxx..........................xx...........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxx................xxxxxxxxxxxx.................xxxxxxxxxxx.................xxxxxxxxxxx.................xxxxxxxxxxx.................xxxxxxxxxxx.................xxxxxxxxxxxx................xxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.....xxxxxxxxxxxxxx..............xxxxxxxxxxxxxx..............xxxxxxxxxxxxxx...............xxxxxxxxxxxxx...............xxxxxxxxxxxxxx..............xxxxxxxxxxxxxx..............xxxxxxxxxxxxxx.....x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxx..............xxxxxxxxxxxxxx..............xxxxxxxxxxxxxx..............xxxxxxxxxxxxxxx.............xxxxxxxxxxxxxxx..............xxxxxxxxxxxxxx..............xxxxxxxxxxxxxx..............xxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.......xxxxxxxxxxx.................xxxxxxxxxxx.................xxxxx.xxxxx.................xxxxx.xxxxx.................xxxxx.xxxxx.................xxxxxxxxxxx.................xxxxxxxxxxx.......x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxx...........xxxxxxxxxxxxxxxxx...........xxxxxxxxxxxxxxxxx.....x.....xxxxxxxxxxxxxxxxx.....x.....xxxxxxxxxxxxxxxxx.....x.....xxxxxxxxxxxxxxxxx...........xxxxxxxxxxxxxxxxx...........xxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxx.....x..x...x.xxxxxxxxxxxxxx.x...........xxxxxxxxxxxxxxx.x...x...x..xxxxxxxxxxxxxxxxxx...x...x...xxxxxxxxxxxxxxxxxx..x...x...x.xxxxxxxxxxxxxxx...........x.xxxxxxxxxxxxxx.x...x..x.....xxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x......xxxx.xx.xxx..................xxxxxxxxxxx.................xxx.xxx.xx..................xxx.xxx.xxx..................xx.xxx.xxx.................xxxxxxxxxxx..................xxx.xx.xxxx......x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxx............xxxxxxxx.xxxxxxxx...........xxxxxxxx.xxxxxxxx...........xxxxxxxx.xxxxxxxx...........xxxxxxxx.xxxxxxxx...........xxxxxxxx.xxxxxxxx...........xxxxxxxx.xxxxxxxx............xxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.......xxxxxxxxxx.........x.........xxxxxxxxx.........x.........xxxxxxxxx.........x.........xxxxxxxxx.........x.........xxxxxxxxx.........x.........xxxxxxxxx.........x.........xxxxxxxxxx.......x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxx..........xxxxxxxx..xxxxxxxxx.........xxxxxxxx..xxxxxxxxx.........xxxxxxxx..xxxxxxxxx.........xxxxxxxxx..xxxxxxxx.........xxxxxxxxx..xxxxxxxx.........xxxxxxxxx..xxxxxxxx..........xxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.........................xx..........................xx..........................xx...........................xx..........................xx..........................xx.........................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxx.xx.xxxxxxxxxxx...xxxxxxxxxx.xx.xxxxxxxxxxx...xxxxxxxxxx.xx..xxxxxxxxxx...xxxxxxxxxx.xxx.xxxxxxxxxx...xxxxxxxxxx..xx.xxxxxxxxxx...xxxxxxxxxxx.xx.xxxxxxxxxx...xxxxxxxxxxx.xx.xxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x..........x..x...........xxx..........x..x...........xxx..........x..xx..........xxx..........x...x..........xxx..........xx..x..........xxx...........x..x..........xxx...........x..x..........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxx........xxxx.............xxx.........xxx.............xxx.........xxx.............xxx.........xxx.............xxx.........xxx.............xxx.........xxx.............xxxx........xxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x........xxxxxxxx.......xxxxx.........xxxxxxx........xxxxx........xxxxxxx........xxxxx........xxxxxxx........xxxxx........xxxxxxx........xxxxx........xxxxxxx.........xxxxx.......xxxxxxxx........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxx........xxxxxxx.....xxxxxxxxx.......xxxxxxxx.....xxxxxxxx.......xxxxxxxx.....xxxxxxxx.......xxxxxxxx.....xxxxxxxx.......xxxxxxxx.....xxxxxxxx.......xxxxxxxxx.....xxxxxxx........xxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x..........x..x...........xx...........x..x...........xx...........xx.xx..........xxx..........xx.xx..........xxx..........xx.xx...........xx...........x..x...........xx...........x..x..........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxx.xx.xxxxxxxxxxx..xxxxxxxxxxx.xx.xxxxxxxxxxx..xxxxxxxxxxx..x..xxxxxxxxxx...xxxxxxxxxx..x..xxxxxxxxxx...xxxxxxxxxx..x..xxxxxxxxxxx..xxxxxxxxxxx.xx.xxxxxxxxxxx..xxxxxxxxxxx.xx.xxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.........................xx...........................x...........................x...........................x...........................x...........................xx.........................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxx......xxxxxxxxxx..xxxxxxxxxxx.....xxxxxxxxxxx.xxxxxxxxxxx.....xxxxxxxxxxx.xxxxxxxxxxx.....xxxxxxxxxxx.xxxxxxxxxxx.....xxxxxxxxxxx.xxxxxxxxxxx.....xxxxxxxxxxx..xxxxxxxxxx......xxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x..........xxxx........................xxxx........................xxxxx.......................xxxxx.......................xxxxx........................xxxx........................xxxx..........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxx.....xxxxxxxxxxxxxxxxxxxxxxx.....xxxxxxxxxxxxxxxxxxxxxxx.....xxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x..........xxxx.........................xxx.........................xxx.........................xxx.........................xxx.........................xxx.........................xxxx..........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...........xx..........................xx..........................xxx.........................xxx.........................xxx..........................xx..........................xx...........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxx..xxxxxxxxxxxxxxxxxxxxxxxxxx..xxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxx..xxxxxxxxxxxxxxxxxxxxxxxxxx..xxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...........xx...........................x...........................x...........................x...........................x...........................x...........................xx...........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x.xxxx...xx..xxxx...x...xxxx...x....xxxx.xx....xxx...x....xxx...x..x.xxx...x....xxx........xxx.x.x....xxx........xxx....x..x.xx....x...xxx....x...xxx..x.xx..xxx....x...xxx....x...x..x...x...xxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.x....xx.........xx...xx....xx...xxx........xxx...xxx..xxx...xxx..x.....xxx..xxx...xxx..xxx...x....xxx...xxx..xxx...xxx..xx....xxx..xxx...xxx...xx...xx....xx...xxx...xx...xxx...xx....xx...xx...x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x...x...xxxxx.xx...xxx....x...xxx....x.xxxxx....x....xx....x....xx..x.x....xx....x....xx....x..xxxx....x....xx....x....xx...xx....xx....x....xxx...x....xxx...x....xxx...xx...xxx...xx...xxx...xx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxx.xx......x..xx.....xxx.xx.....xxx.x......xxx.xx.....xxx.xxx....x.x.xxx....xxx.xxx....xxx.xx.....xxx.xxx....xxx.xxx....xx..xxx....xxx.xxx.....xx.xxx.....xx.xxx.....xx..xx.....xx..xx.....xx..x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx.......xxxx.......xxxx.......xxxx......xxxxx.......xxxx.......xxxx.......xxxx.......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx...x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x..xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxxx......xxxxx......xxxxx......xxxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx.....xxxxxx.....xxxxxx.....xxxxxx.....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx..x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...xx.........xx.........xx.........xx.........xx.........xx.........xx.........xx.........xx..........xx.........xx.........xx.........xx.........xx.........xx.........xx.........xx.........x.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx.x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x...............................................................................................................................................................................................x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x...............................................................................................................................................................................................x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x......xx......xx......xx......xx......xx......xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx......xx......xx......xx......xx......xx......x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxx......xx......xx......xx......xx......xx......xx......xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx......xx......xx......xx......xx......xx......xx......xxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x.....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx.....x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxx....xxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x...............................................................................................................................................................................................x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x...............................................................................................................................................................................................x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxx..xxxx..xxxxxxxxxxxxx..xxx..xxxxxxxxxxxxxxxxxx..xxxxxxxxxxxx.xxxxx.xxxxxxxxxxxxxx.xxxx.xxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxx..xxxx..xxxxxxxxxxxxx..xxx..xxxxxxxxxxxxxxxxxxxx..xxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.............xx....xx.............xx...xx..................xx............x.....x..............x....x...................x............xx....xx.............xx...xx....................xx...........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxx..xxxx...xxxxxxxxxxxx..xxx...xxxxxxxxxxxx..............xxxx..xxxx...xxxxxxxxxxxx...xxx..xxxxxxxxxxx..............xxxxx...xxxx..xxxxxxxxxxxx...xxx...xxxxxxxxxxxx................xxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.............xx....xxx............xx....xx............xxxxxxxxxxxxx.....xx....xxx............xxx...xx............xxxxxxxxxxxxx.....xx.....xx............xxx...xxx.............xxxxxxxxxxxxxx.....x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxx...xxxx...xxxxxxxxxxxx..xxxx...xxxxxxxxxxx.............xxxx...xxxx...xxxxxxxxxxxx...xxx...xxxxxxxxxxx.............xxxxx..xxxxx..xxxxxxxxxxxx...xxx...xxxxxxxxxxxxx..............xxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x............xx.....xxx............xx....xxx............xxxxxxxxxxx.....xxx.....xx............xx.....xx............xxxxxxxxxxx......xx.....xx............xxx....xx...............xxxxxxxxxx.......x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxx..xxxxx...xxxxxxxxxxx...xxxx...xxxxxxxxxxxx...........xxxxx...xxxxx..xxxxxxxxxxxx..xxxxx...xxxxxxxxxxx...........xxxxx...xxxxx...xxxxxxxxxxx...xxxx...xxxxxxxxxxxxxx..........xxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x............xx.....xxx...........xxx.....xx...............xx.xx........xx......xx............xx.....xxx..............xx.xx........xxx.....xxx...........xx.....xxx................xx..x..........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxx...xxxxx...xxxxxxxxxxx...xxxxx...xxxxxxxxxxxxxx..x..xxxxxxx...xxxxxx...xxxxxxxxxx...xxxxx...xxxxxxxxxxxxxx..x..xxxxxxxx...xxxxx...xxxxxxxxxxx..xxxxx....xxxxxxxxxxxxxxx..xx.xxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...........xxx......xx...........xxx.....xxx..........................xxx......xxx..........xxx......xx...........................xx......xxx...........xx......xxx..............................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxx...xxxxxx...xxxxxxxxxx...xxxxx....xxxxxxxxxx...........xxxx...xxxxxx...xxxxxxxxxx...xxxxxx...xxxxxxxxxx...........xxxx...xxxxxx...xxxxxxxxxx...xxxxxx...xxxxxxxxxxxxx..........xxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...........xxx......xx...........xxx.....xxx............xxxxxxxxx.....xxx......xxx..........xxx......xxx...........xxxxxxxxx.....xxx......xxx..........xxx......xxx.............xxxxxxxxxx.......x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxx...xxxxx...xxxxxxxxxxx...xxxxx...xxxxxxxxxxxx.........xxxxx...xxxxxx...xxxxxxxxxx...xxxxx....xxxxxxxxxxx.........xxxxx....xxxxx...xxxxxxxxxx....xxxxx...xxxxxxxxxxxxx..........xxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...........xxx.....xxx...........xxx.....xxx.............xxxxxxx......xxx......xxx..........xxx.....xxx.............xxxxxxx.......xxx.....xxx...........xxx.....xx...............xxxxxxxx........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxx....xxxx...xxxxxxxxxxx...xxxx....xxxxxxxxxxxxx.......xxxxxx....xxxx....xxxxxxxxxx...xxxxx...xxxxxxxxxxxxx.......xxxxxxx...xxxxx...xxxxxxxxxxx...xxxx...xxxxxxxxxxxxxxx........xxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x............xxx....xxx...........xxx....xxx...............x.x.x........xxx....xxx...........xxx.....xxx..............x.x.x........xxx.....xxx...........xxx....xxx................x.x..x.........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxx...xxxx...xxxxxxxxxxx...xxxx...xxxxxxxxxxxxxxx.x.x.xxxxxxxx...xxxx...xxxxxxxxxxx....xxx....xxxxxxxxxxxxxx.x.x.xxxxxxxx....xxx....xxxxxxxxxxx...xxx....xxxxxxxxxxxxxxxx.x.xx.xxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x............xxx....xxx...........xxx....xxx............................xxx....xxx............xxx...xxx............................xxxx...xxxx...........xxx...xxx................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxx...............................xxxxxxxxxxxxxx......xxxxxxxx...............................xxxxxxxxxxxxxxx......xxxxxxx...............................xxxxxxxxxxxxxxxxx......xxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x............xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx................xxxxx........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx................xxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.................xxxxx..........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxx..............................xxxxxxxxxxxxxxxx.....xxxxxxxx..............................xxxxxxxxxxxxxxxx.....xxxxxxxxx..............................xxxxxxxxxxxxxxxxx.....xxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x............xxxxxx.xxxxxxxxxxxxxxxxxxxxxxx................xxxx.........xxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.................xxxx.........xxxxx.xxxxxxxxxxxxxxxxxxxxxxxx..................xxxx..........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxx......x........................xxxxxxxxxxxxxxx....xxxxxxxxx......x.......x.......x........xxxxxxxxxxxxxxxx....xxxxxxxxx.....x.........................xxxxxxxxxxxxxxxxx....xxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x............xxxx....xxxx....xxxx....xxxxxxx................xxx.........xxxx....xxxx....xxxxx...xxxxxxx................xxx..........xxxx....xxxx....xxxx....xxxxxxx.................xxx...........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxx....xxxx....xxxx....xxxx........xxxxxxxxxxxxxxx...xxxxxxxxx....xxxx....xxxx.....xxx........xxxxxxxxxxxxxxx...xxxxxxxxxx....xxxx....xxxx....xxxx.......xxxxxxxxxxxxxxxxx...xxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x............xxxx....xxxx....xxxx....xxxxxxxx...............xx..........xxxx....xxxx....xxxxx...xxxxxxxx................xx..........xxxx....xxxx....xxxx....xxxxxxx..................xx...........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxx......x.......x.......x.........xxxxxxxxxxxxxxx..xxxxxxxxxx......x.......x.......x.........xxxxxxxxxxxxxxxx..xxxxxxxxxx.....x.......x.......x..........xxxxxxxxxxxxxxxxx..xxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x............xxxxxx.xxxxxxx.xxxxxxx.xxxxxxxxx................x..........xxxxxx.xxxxxxx.xxxxxxx.xxxxxxxxx................x...........xxxxx.xxxxxxx.xxxxxxx.xxxxxxxxxx..............................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxx..................................xxxxxxxxxxxxxxx.xxxxxxxxx..................................xxxxxxxxxxxxxxx.xxxxxxxxx..................................xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.........................xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.........................xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..............................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxx....................................xxxxxxxxxxxxxxxxxxxxxxxx...................................xxxxxxxxxxxxxxxxxxxxxxxx....................................xxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.........xxx.........................xxxxxxxx........................xx.........................xxxxxxxx........................xxx........................xxxxxxxxx.............................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxx.....xxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x........xx...........................xxxxxxxxx.....................xx............................xxxxxxxx.....................xxx...........................xxxxxxxx.............................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxx........xxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x......................................xxxxxxxx...................................................xxxxxxxx....................................................xxxxxxxx............................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..........xxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.......................................xxxxxxxxx..................................................xxxxxxxxxx..................................................xxxxxxxxx..........................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.............xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.............xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx............xxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x........................................xxxxxxxxxxxx...............................................xxxxxxxxxxxx...............................................xxxxxxxxxxxx.......................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx............xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx............xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.............xxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.........................................xxxxxxxxx..................................................xxxxxxxxx...................................................xxxxxxxx.........................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx........xxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.........................................xx.xxx.....................................................xxxxxx......................................................xxxxx............................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...x...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x........................................xx...xx....................................................xx...xx.....................................................xx..xx............................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xx...xxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.......................................xx.....xx..................................................xx.....xx...................................................xx....xx...........................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxx...xxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x......................................xx.......xx................................................xx.......xx.................................................xx......xx..........................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..xxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.....................................xxx........xx...............................................xx........xx...............................................xx........xx.........................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.....xxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...................................xxxx.........xxx............................................xxxx........xxx............................................xxxx.........xx........................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.......xxxxxxxx.....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.......xxxxxxxx.....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.......xxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................x....xx........xx.xx.......................................xx...xx........xxx.x.......................................xx...xx.........xx.x......................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxx...xxxxxxx..x....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxx...xxxxxxx...x...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxx...xxxxxxx...x...xxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x......................................xxx.......xx....x..........................................xxx.......xx....x...........................................xx.......xxx...x....................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx....xxxxxx....xxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxx...xxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx....xxxxxx...xxx.xxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.....................................xxxx......xxxx..............................................xxx.......xxx..............................................xxxx......xxx........................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx......xxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx......xxxxx......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx......xxxxx......xxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x....................................x...xx....xxx..x...........................................x...xx.....xx..xx..........................................xx..xx.....xx..xx......................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxx..xxxx...xx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..xxx...xxxx..xx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xx...xxxx..xx...xxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.....................................................x..........................................................x..........................................................x.....................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x...............................................................................................................................................................................................x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxxx..xxxxxx..xxxxxx..xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx..xxxxxx..xxxxxx..xxxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x......xx......xx......xx.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......xx......xx......xx......x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxx....xxxx....xxxx....xxxx....xxxx....xxxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxxx....xxxx....xxxx....xxxx....xxxx....xxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x.....xxxx....xxxx....xxxx....xxxx....xxxx....xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx....xxxx....xxxx....xxxx....xxxx....xxxx.....x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxx....xxxx....xxxx....xxxx....xxxx....xxxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxxx....xxxx....xxxx....xxxx....xxxx....xxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x......xx......xx......xx.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......x.......xx......xx......xx......x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxxx..xxxxxx..xxxxxx..xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx..xxxxxx..xxxxxx..xxxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x...............................................................................................................................................................................................x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxxx.xxxxxxxxxx.xxxxxxxxxx.xxxxxxxxxx.xxxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx.x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...xx.........xx.........xx.........xx.........xx.........xx.........xx..........x..........x..........x..........x..........xx.........xx.........xx.........xx.........xx.........xx.........x.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx....xxxxxxx..x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x..xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx........xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx.......xxxx.......xxxx.......xxxx.......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx...x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxx.xx.....xxx.xx.....xxx.xx.....xxx.xx.....xxx.xx.....xxx.xx.....xxx.xx.....xxx.xxx....xxx.xxx....xxx.xxx....xxx.xxx.....xx.xxx.....xx.xxx.....xx.xxx.....xx.xxx.....xx.xxx.....xx.xxx.....xxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x...x...xxx....x...xxx....x...xxx....x...xxx....x...xxx....x....xx....x....xx....x....xx....x....xx....x....xx....x....xx....x....xx....x....xxx...x....xxx...x....xxx...x....xxx...x....xxx....x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xx...xx...xxx...xx...xxx...xx...xxx...xx...xxx...xx...xxx...xxx..xxx...xxx..xxx...xxx..xxx...xxx..xxx...xxx..xxx...xxx..xxx...xxx..xxx...xxx...xx...xxx...xx...xxx...xx...xxx...xx...xxx...xx...x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x..xxx...x....xxx...x....xxx...x....xxx...x....xxx...x....xxx...x....xxx...x....xxx........xxx........xxx........xxx....x...xxx....x...xxx....x...xxx....x...xxx....x...xxx....x...xxx....x...xxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x................................................................................................x...........................................................................x....................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxx..xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..xxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...................xx.....................................x.....................................x.....................................x.....................................xx...................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...................xxx...................................xxx...................................xxx...................................xxx...................................xxx...................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxx.....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.....xxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x..................x..x........................x.........xx.xx.................................xx.xx.................................xx.xx.........x........................x..x..................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxx.....xxxx..xx..xxxx.....xxxxxxxxxxxxxx.....xxxx...x..xxxxxx...xxxxxxxxxxxxxxx....xxxxx..x..xxxxx....xxxxxxxxxxxxxxx...xxxxxx..x...xxxx.....xxxxxxxxxxxxxx.....xxxx..xx..xxxx.....xxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.........xx.x....xx..xx....xxxx................xx.x....xxx.xx......xxx...............xx.x.....xx.xx.....x.xx...............xxx......xx.xxx....x.xx................xxxx....xx..xx....x.xx.........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxx..x.......xx..........xxxxxxxxxxxxxxxx..x........x.......x...xxxxxxxxxxxxxxx..x........x........x..xxxxxxxxxxxxxxx...x.......x........x..xxxxxxxxxxxxxxxx..........xx.......x..xxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x..........x...xxxxx..xxxxx...xx.................x...xxxxxx.xxxxxx..xx.................x...xxxxxx.xxxxxx...x.................xx..xxxxxx.xxxxxx...x.................xx...xxxxx..xxxxx...x..........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxx...x.....xx.....xx...xxxxxxxxxxxxxxxxx...x......x......x...xxxxxxxxxxxxxxxxx...x......x......x...xxxxxxxxxxxxxxxxx...x......x......x...xxxxxxxxxxxxxxxxx...xx.....xx.....x...xxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...........xx...x.x..x.x....xx...................xx...xxxx.x.xx...xx...................xx...xx.x.x.xx...xx...................xx...xx.x.xxxx...xx...................xx....x.x..x.x...xx...........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxx....x...xx...xx....xxxxxxxxx.xxxxxxxxx....x....x.x..x....xxxxxxxxx.xxxxxxxxx....x..x.x.x..x....xxxxxxxxx.xxxxxxxxx....x..x.x....x....xxxxxxxxx.xxxxxxxxx....xx...xx...x....xxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...........xxxx...........xxx..........x.........xxxx...........xxx..........x..........xxx...........xxx..........x..........xxx...........xxxx.........x..........xxx...........xxxx...........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxx........xxxxxxxx........xxxxxx..xxxxxx.........xxxxxxx........xxxxxx..xxxxxxx........xxxxxxx........xxxxxx...xxxxxx........xxxxxxx.........xxxxxx..xxxxxx........xxxxxxxx........xxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x........xxxxxxx...........xxxxxx......xx......xxxxxxx...........xxxxxx......xx.......xxxxxx...........xxxxxx......xxx......xxxxxx...........xxxxxxx......xx......xxxxxx...........xxxxxxx........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxx...x.......xxxxxxxxxxx......x....................xxxxxxxxxxx......x.............x......xxxxxxxxxxx......x.............x......xxxxxxxxxxx....................x......xxxxxxxxxxx.......x...xxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x....xxx..........................xxxxxxxxxxxx..........................xxxxxxxxxxxx...........................xxxxxxxxxxx...........................xxxxxxxxxxxx..........................xxx....x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxx............xxxxxxxx..............................xxxxxxxxx.............................xxxxxxxxx.............................xxxxxxxxx..............................xxxxxxxx............xxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.........xxxxx............xxxxx.......xx.......xxxxx.............xxxx.......xx........xxxxx...........xxxxx........xx.......xxxx.............xxxxx.......xx.......xxxxx............xxxxx.........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxx.......xxxxxxxxx......xxxxxxx..xxxxxxx.......xxxxxxxxx......xxxxxxx..xxxxxxxx......xxxxxxxxx......xxxxxxxx..xxxxxxx......xxxxxxxxx.......xxxxxxx..xxxxxxx......xxxxxxxxx.......xxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...........xxx............xxx..........x.........xxxx...........xxx..........x.........xxxx...........xxxx.........x..........xxx...........xxxx.........x..........xxx............xxx...........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxx....xx...xx.x..x....xxxxxxxxx.xxxxxxxxx....x....x.x..x....xxxxxxxxx.xxxxxxxxx....x....x....x....xxxxxxxxx.xxxxxxxxx....x..x.x....x....xxxxxxxxx.xxxxxxxxx....x..x.xx...xx....xxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x..........xx....x.x..x.xx...xx...................xx...xxxx.x.xx...xx...................xx...xxxx.xxxx...xx...................xx...xx.x.xxxx...xx...................xx...xx.x..x.x....xx..........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxx..x......xx......x...xxxxxxxxxxxxxxxxx...x......x......x...xxxxxxxxxxxxxxxxx...x......x......x...xxxxxxxxxxxxxxxxx...x......x......x...xxxxxxxxxxxxxxxxx...x......xx......x..xxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x..........x..xxxxxx..xxxxxx...x.................x...xxxxxx.xxxxxx...x.................x...xxxxxx.xxxxxx...x.................x...xxxxxx.xxxxxx...x.................x...xxxxxx..xxxxxx..x..........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxx..........xx.......x...xxxxxxxxxxxxxxx..x........x...........xxxxxxxxxxxxxxx...........x...........xxxxxxxxxxxxxxx...........x........x..xxxxxxxxxxxxxxx...x.......xx..........xxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.........xxx.....xx..xx......xxx...............xx.......xx.xx......xxx...............xxx......xx.xx......xxx...............xxx......xx.xx.......xx...............xxx......xx..xx.....xxx.........x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxx....xxxxx..xx..xxxxxx...xxxxxxxxxxxxxx...xxxxxxx..x..xxxxxx...xxxxxxxxxxxxxx....xxxxxx..x..xxxxxx....xxxxxxxxxxxxxx...xxxxxx..x..xxxxxxx...xxxxxxxxxxxxxx...xxxxxx..xx..xxxxx....xxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x..................x..x..................................xx.x..................................xx.xx..................................x.xx..................................x..x..................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx....xxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...................xx....................................xxx...................................xxx...................................xxx....................................xx...................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxx..xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..xxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x....................x.....................................x.....................................x.....................................x.....................................x....................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x.xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx........xxx........xxx........xxx........xxx........xxx........xxx........xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.x....xxx..xx....xxx..xx....xxx..xx....xxx..xx....xxx..xx....xxx..xxx...xxx..xxx...xxx..xxx...xxx..xxx...xxx..xxx...xxx..xxx...xxx..xxx....xx..xxx....xx..xxx....xx..xxx....xx..xxx....xx..xxx...x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x..xx....xx...xx....xx...xx....xx...xx....xx...xx....xx...xx....xx....x....xx....x....xx....x....xx....x....xx....x....xx....x....xx....xx...xx....xx...xx....xx...xx....xx...xx....xx...xx....xx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xx..xx.....xx..xxx....xx..xxx....xx..xxx....xx..xxx....xx..xxx....xxx.xxx....xxx.xxx....xxx.xxx....xxx.xxx....xxx.xxx....xxx.xxx....xxx..xx....xxx..xx....xxx..xx....xxx..xx....xxx..xx.....xx..x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x......xxxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxx.......xxxxx...x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x..xxxx.......xxxx.......xxxx.......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx......xxxxx.......xxxx.......xxxx.......xx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xx....xxxxxxx....xxxxxxx....xxxxxxx.....xxxxxx.....xxxxxx.....xxxxxx.....xxxxxx.....xxxxxx.....xxxxxx.....xxxxxx.....xxxxxx.....xxxxxx.....xxxxxx.....xxxxxx.....xxxxxxx....xxxxxxx....xxxxxxx..x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x...xx.........xx.........xx.........xx.........xx.........xxx........xxx........xxx........xxx........xxx........xxx........xxx........xxx.........xx.........xx.........xx.........xx.........x.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx...xxxxxxxx...xxxxxxxx...xxxxxxxx...xxxxxxxx...xxxxxxxx...xxxxxxxx...xxxxxxxx...xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx..xxxxxxxxx.x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.x...............................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x...............................................................................................................................................................................................x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxxx.xxxxxxx.xxxxxxx.xxxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx..xxxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x......xx......xx......xx......xx......xx......xx......xx......xx......xx......xx.......x.......x.......x.......xx......xx......xx......xx......xx......xx......xx......xx......xx......xx......x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x.....xxxx....xxxx....xxxx....xxxx....xxxx....xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx...xxxxx....xxxx....xxxx....xxxx....xxxx....xxxx.....x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxx....xxxx....xxxx....xxxx....xxxx....xxxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxx.....xxxx....xxxx....xxxx....xxxx....xxxx....xxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x.......................x.......x.......x...............................................x.......x.......x...............................................x.......x.......x.......................x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.xxxxxxxxxxxxxxxxxxxxxxx.xxxxxxx.xxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxx.xxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxx.xxxxxxx.xxxxxxxxxxxxxxxxxxxxxxx.x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.x...............................................................................................................................................................................................x.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.x.................................................................................................................................................................................................x.x."
+    },
+    {
+      "yarn": 0,
+      "dc": "..x...................................................................................................................................................................................................x.."
+    },
+    {
+      "yarn": 1,
+      "dc": ".x.....................................................................................................................................................................................................x."
+    },
+    {
+      "yarn": 0,
+      "dc": "........................................................................................................................................................................................................."
+    }
+  ],
+  "yarns": [
+    {
+      "name": "Cherry",
+      "rgb": [
+        184,
+        32,
+        46
+      ]
+    },
+    {
+      "name": "Snow",
+      "rgb": [
+        250,
+        250,
+        247
+      ]
+    }
+  ],
+  "weight": "Medium",
+  "gauge": {
+    "stitches": 14.0,
+    "rows": 14.0,
+    "sc_length": null
+  },
+  "reversible": false,
+  "notes": "Sweater bands of reindeer, stars and firs."
+}

@@ -1,0 +1,11 @@
+/target/
+
+# Example pictures made from personal and third-party photos
+/docs/
+
+# Keys, sign-ins and bought patterns never belong here
+ravelry-key.json
+ravelry-account.json
+settings.json
+.env
+*.pdf
